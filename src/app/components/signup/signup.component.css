@@ -1,0 +1,72 @@
+/* Reusing auth styles for consistent look */
+@import '../login/login.component.css';
+
+/* Additional styles specifically for the role selector, 
+   which is not present in the login component. */
+.role-selector {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.role-option {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #f8fafc;
+}
+
+.role-option:hover {
+  border-color: #4f46e5;
+  background-color: #f5f3ff;
+}
+
+.role-option.active {
+  border-color: #4f46e5;
+  background-color: #eef2ff;
+}
+
+.role-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4f46e5;
+}
+
+.role-icon-wrapper svg {
+  width: 24px;
+  height: 24px;
+}
+
+.role-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+.check-badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 20px;
+  height: 20px;
+  background-color: #4f46e5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.check-badge svg {
+  width: 12px;
+  height: 12px;
+}
